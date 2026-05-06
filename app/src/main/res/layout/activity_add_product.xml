@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F8F9FA"
+    tools:ignore="HardcodedText"> <TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Add New Product"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:layout_marginBottom="24dp"
+    android:textColor="#212529"/>
+
+    <EditText
+        android:id="@+id/etProductName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Product Name"
+        android:inputType="textCapWords"
+        android:importantForAutofill="no"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etProductPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Price (e.g., 25.50)"
+        android:inputType="numberDecimal"
+        android:importantForAutofill="no"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etProductCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Category (e.g., Dairy, Produce)"
+        android:inputType="textCapWords"
+        android:importantForAutofill="no"
+        android:layout_marginBottom="24dp"/>
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchAvailability"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="In Stock"
+        android:textSize="18sp"
+        android:checked="true"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnSaveProduct"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Product"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:backgroundTint="#0D6EFD"/>
+
+</LinearLayout>
