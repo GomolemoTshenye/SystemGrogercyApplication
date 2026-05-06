@@ -1,4 +1,4 @@
-markdown_content = """# SmartGrocer - Product Info Manager
+
 
 **Developer:** Gomolemo Tshenye (ST10341577)  
 **Program:** IIE Bachelor of Computer and Information Science in Application Development  
